@@ -11,7 +11,10 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-800"></div>
+      <div 
+  className="absolute inset-0 bg-[url('https://www.toptal.com/designers/subtlepatterns/patterns/topography.png')] bg-repeat opacity-20"
+></div>
+
 
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900/90 via-gray-800/85 to-gray-700/90"></div>
       <div className="absolute inset-0 bg-black/30"></div>

@@ -11,12 +11,8 @@ const Hero = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{
-          backgroundImage: 'url(https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920)'
-        }}
-      ></div>
+      <div className="absolute inset-0 bg-gradient-to-r from-indigo-900 via-purple-900 to-pink-800"></div>
+
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900/90 via-gray-800/85 to-gray-700/90"></div>
       <div className="absolute inset-0 bg-black/30"></div>
       
